@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Connexion Admin</title>
+  <style>
+     body {
+      /* ANCIEN BACKGROUND : background: linear-gradient(135deg, #2b1055, #7597de); */
+
+      /* NOUVEAU BACKGROUND AVEC IMAGE ET SUPERPOSITION */
+      background-image: linear-gradient(rgba(43, 16, 85, 0.7), rgba(117, 151, 222, 0.7)), url('img/gala1.png'); /* Assurez-vous que le chemin est correct */
+      background-repeat: no-repeat;
+      background-position: center center;
+      background-attachment: fixed;
+      background-size: cover; /* L'image couvrira toujours l'arrière-plan entier */
+      
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    form {
+      background: rgba(255,255,255,0.1);
+      padding: 25px;
+      border-radius: 10px;
+      width: 300px;
+      text-align: center;
+      backdrop-filter: blur(10px);
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: none;
+      outline: none;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      background: #ffda79;
+      border: none;
+      color: #2b1055;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    a {
+      color: #ffda79;
+      text-decoration: none;
+      display: inline-block;
+      margin-top: 10px;
+      transition: 0.3s;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <form action="admin_login.php" method="POST">
+    <h2>Connexion admin</h2>
+    <input type="email" name="email" placeholder="Email" required>
+    <input type="password" name="motdepasse" placeholder="Mot de passe" required>
+    <button type="submit">Connexion</button> 
+    <a href="index.html">Retour à l’accueil</a>
+  </form>
+
+</body>
+</html>

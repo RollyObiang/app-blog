@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connexion - Plateforme Produits</title>
+  <style>
+   body {
+      /* ANCIEN BACKGROUND : background: linear-gradient(135deg, #2b1055, #7597de); */
+
+      /* NOUVEAU BACKGROUND AVEC IMAGE ET SUPERPOSITION */
+      background-image: linear-gradient(rgba(43, 16, 85, 0.7), rgba(117, 151, 222, 0.7)), url('img/gala1.png'); /* Assurez-vous que le chemin est correct */
+      background-repeat: no-repeat;
+      background-position: center center;
+      background-attachment: fixed;
+      background-size: cover; /* L'image couvrira toujours l'arrière-plan entier */
+      
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+      margin-bottom: 20px;
+      text-shadow: 0 0 10px rgba(255,255,255,0.5);
+    }
+
+    form {
+      background: rgba(255,255,255,0.1);
+      padding: 30px;
+      border-radius: 15px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 0 15px rgba(0,0,0,0.3);
+      width: 300px;
+      text-align: center;
+      animation: slideUp 1s ease;
+    }
+
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(50px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 8px;
+      outline: none;
+      font-size: 1rem;
+    }
+
+    input[type="email"], input[type="password"] {
+      background: rgba(255,255,255,0.9);
+    }
+
+    button {
+      background: #ffda79;
+      border: none;
+      color: #2b1055;
+      font-weight: bold;
+      padding: 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      width: 100%;
+      transition: all 0.3s;
+    }
+
+    button:hover {
+      background: #fff;
+      transform: scale(1.05);
+    }
+
+    a {
+      color: #ffda79;
+      text-decoration: none;
+      display: inline-block;
+      margin-top: 10px;
+      transition: 0.3s;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Connexion 🔐</h1>
+  <form action="connexion.php" method="POST">
+    <input type="email" name="email" placeholder="Email" required>
+    <input type="password" name="motdepasse" placeholder="Mot de passe" required>
+    <button type="submit">Se connecter</button>
+    <a href="inscription.html">Pas encore inscrit ?</a><br>
+    <a href="index.html">Retour à l’accueil</a>
+  </form>
+
+</body>
+</html>

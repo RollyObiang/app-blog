@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accueil - Plateforme Produits</title>
+  <style>
+    /* --- STYLE GLOBAL --- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      /* ANCIEN BACKGROUND : background: linear-gradient(135deg, #2b1055, #7597de); */
+
+      /* NOUVEAU BACKGROUND AVEC IMAGE ET SUPERPOSITION */
+      background-image: linear-gradient(rgba(43, 16, 85, 0.7), rgba(117, 151, 222, 0.7)), url('img/gala1.png'); /* Assurez-vous que le chemin est correct */
+      background-repeat: no-repeat;
+      background-position: center center;
+      background-attachment: fixed;
+      background-size: cover; /* L'image couvrira toujours l'arrière-plan entier */
+      
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    header {
+      width: 100%;
+      padding: 20px 10%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(15, 0, 0, 0.1);
+      backdrop-filter: blur(10px);
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 1000;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 15px; /* Cette marge sera appliquée à l'élément h1, mais comme il est dans le header flexbox, cela pourrait ne pas avoir l'effet attendu. Généralement, pas de marge sur les éléments de navigation. */
+      color: #ffda79;
+      text-shadow: 0 0 15px rgba(8, 8, 8, 0.3);
+    }
+
+    header h1:hover {
+      transform: scale(1.05);
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #fff;
+      margin: 0 15px;
+      font-weight: 500;
+      position: relative;
+    }
+
+    nav a::after {
+      content: '';
+      position: absolute;
+      width: 0%;
+      height: 2px;
+      left: 0;
+      bottom: -4px;
+      background: #fff;
+      transition: 0.3s;
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    /* --- SECTION PRINCIPALE --- */
+    section {
+      margin-top: 120px;
+      text-align: center;
+      max-width: 700px;
+      animation: slideUp 1s ease-in-out;
+    }
+
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h2 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+      color: #ffda79;
+      text-shadow: 0 0 15px rgba(10, 10, 10, 0.3);
+    }
+
+    p {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #e4e4e4;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      background: #ffda79;
+      color: #2b1055;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 30px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: all 0.3s ease;
+      box-shadow: 0 0 15px rgba(12, 12, 12, 0.5);
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px rgba(29, 28, 28, 0.8);
+    }
+
+    footer {
+      position: absolute;
+      bottom: 10px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #ccc;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1 class="logo">  App<span>Blog</span></h1> 
+    <nav>
+      <a href="produits.php">Articles</a>
+<a href="admin_login.html">Dashboard</a>
+      <a href="connexion.html">Connexion</a>
+      <a href="inscription.html">Inscription</a>    
+    </nav>
+  </header>
+
+  <section>
+    <h2>Bienvenue sur notre plateforme </h2>
+    <p>
+      Découvrez les meilleurs articles partagés par nos administrateurs.   
+      Les utilisateurs peuvent s’inscrire, se connecter et parcourir les articles disponibles.
+    </p>
+
+    <a href="connexion.html" class="btn">Se connecter</a>
+    <a href="inscription.html" class="btn" style="margin-left: 10px;">S’inscrire</a>
+  </section>
+
+  <footer>
+    © 2025 Plateforme articles — Tous droits réservés.
+  </footer>
+
+</body>
+</html>
